@@ -607,6 +607,10 @@ part
   ;
 ```
 
+# Windows necesita un driver
+
+Acceder a https://learn.adafruit.com/usbtinyisp/download y descargar la versión firmada de los drivers.
+
 ## Licencias
 
 El hardware original del usbtinyisp son distribuidos bajo la licencia CC 2.5 Attrib./Share-alike.
