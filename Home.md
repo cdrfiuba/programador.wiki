@@ -134,19 +134,19 @@ Si el programador posee un micro ATtinny4313 se debe grabar este Firmware [[http
 
 ### Programar el microcontrolador del programador.
 
-Una vez que tenés la placa armada, tenés que programar el ATtiny2313 (o ATtiny4313) que usa el programador. Para grabar el firmware seleccionado en el paso anterior, vas a necesitar otro programador que ya esté funcionando. Si no es uno igual, se puede usar por ejemplo un stk200 (acá tenés un [ejemplo](http://www.robotgames.net/atmel/Cables.htm)). Si usas [avrdude](http://www.bsdhome.com/avrdude/), los comandos son los siguientes (cambiar donde dice main.hex por prog8253.hex si es para 8051).
+Una vez que tenés la placa armada, tenés que programar el ATtiny4313 (o ATtiny2313 usando una versión anterior) que usa el programador. Para grabar el firmware seleccionado en el paso anterior, vas a necesitar otro programador que ya esté funcionando. Si no es uno igual, se puede usar por ejemplo un stk200 (acá tenés un [ejemplo](http://www.robotgames.net/atmel/Cables.htm)). Si usas [avrdude](http://www.bsdhome.com/avrdude/), los comandos son los siguientes.
 
 Para subir el firmware:
 ```
-$ avrdude -c usbtiny -p t2313 -U flash:w:main.hex:i
+$ avrdude -c usbtiny -p t4313 -U flash:w:main.hex:i
 ```
 
 Para ajustar los fuses para que use cristal externo:
 ```
-$ avrdude -c usbtiny -p t2313 -U hfuse:w:0xdf:m -U lfuse:w:0xef:m
+$ avrdude -c usbtiny -p t4313 -U hfuse:w:0xdf:m -U lfuse:w:0xef:m
 ```
 
-Si el micro es un ATtiny4313 reemplaza t2313 por t4313
+Si el micro es un ATtiny2313 reemplaza t4313 por t2313
 
 ```
 $ avrdude -c usbtiny -p t4313 -U flash:w:main.hex:i
