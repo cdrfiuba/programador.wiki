@@ -4,11 +4,11 @@ Este programador es una versión adaptada del [usbtinyisp](http://www.ladyada.ne
 
 Hacemos disponibles bajo licencias libres tanto el esquemático como el diseño del PCB para que cada uno pueda fabricar su placa, o modificarla a gusto.
 
-[[https://raw.githubusercontent.com/wiki/cdrfiuba/programador/prog_text.png|alt=programador_partes]]
+[[prog_text.png|alt=programador_partes]] [programador_partes](prog_text.png)
 
 ## ¿Cómo armar el programador?
 
-Para que puedas armar un programador, dispones del esquemático y el diseño del PCB en document\#36. Si preferís mandar a fabricar el PCB, acá hay una lista de \[\[fabricantes\]\].
+Para que puedas armar un programador, dispones del esquemático y el diseño del PCB en document\#36. Si preferís mandar a fabricar el PCB, acá hay una lista de [[fabricantes]].
 La versión 1.8 se puede conseguir en Ernesto Mayer bajo la referencia A42775.
 Además de estos diseños vas a necesitar una cantidad de materiales, que depende de la versión en particular que utilices.
 
@@ -130,7 +130,7 @@ Lista de materiales:
 
 ### ¿Qué firmware debe llevar mi programador?
 
-Si el programador posee un micro ATtinny4313 se debe grabar este Firmware [[https://raw.githubusercontent.com/wiki/cdrfiuba/programador/main.hex]] v0.3.0 que permite grabar microcontroladores de la familia 8051 y AVR.
+Si el programador posee un micro ATtinny4313 se debe grabar este Firmware [main.hex](https://raw.githubusercontent.com/wiki/cdrfiuba/programador/main.hex) v0.3.0 que permite grabar microcontroladores de la familia 8051 y AVR.
 
 ### Programar el microcontrolador del programador.
 
@@ -621,15 +621,15 @@ El firmware del USBtinyISP: Copyright © 2006 Dick Streefland as GNU General Pub
 
 ## Hojas de  datos
 
-* [[https://raw.githubusercontent.com/wiki/cdrfiuba/programador/AT89S52.pdf]]
-* [[https://raw.githubusercontent.com/wiki/cdrfiuba/programador/AT89S53.pdf]]
-* [[https://raw.githubusercontent.com/wiki/cdrfiuba/programador/AT89S8252.pdf]]
-* [[https://raw.githubusercontent.com/wiki/cdrfiuba/programador/At89S8253_errata.pdf]]
-* [[https://raw.githubusercontent.com/wiki/cdrfiuba/programador/attiny_2313_4313.pdf]]
+* [AT89S52.pdf](https://www.github.com/cdrfiuba/programador/wiki/AT89S52.pdf)
+* [AT89S53](https://www.github.com/cdrfiuba/programador/wiki/AT89S53.pdf)
+* [AT89S8252](https://www.github.com/cdrfiuba/programador/wiki/AT89S8252.pdf)
+* [At89S8253_errata](https://www.github.com/cdrfiuba/programador/wiki/At89S8253_errata.pdf)
+* [attiny_2313_4313](https://www.github.com/cdrfiuba/programador/wiki/attiny_2313_4313.pdf)
 
 ## Archivos de fabricación
 
-* [[https://raw.githubusercontent.com/wiki/cdrfiuba/programador/placa_usb_v1_8.tar.gz]]
-* [[https://raw.githubusercontent.com/wiki/cdrfiuba/programador/usbtiny_fab_1_8.zip]]
-* [[https://raw.githubusercontent.com/wiki/cdrfiuba/programador/usbtinyisp_fab_1_7.tar.gz]]
-* [[https://raw.githubusercontent.com/wiki/cdrfiuba/programador/usbtinyisp_pdf_1_7.tar.gz]]
+* [placa_usb_v1_8](https://www.github.com/cdrfiuba/programador/wiki/placa_usb_v1_8.tar.gz)
+* [usbtiny_fab_1_8](https://www.github.com/cdrfiuba/programador/wiki/usbtiny_fab_1_8.zip)
+* [usbtinyisp_fab_1_7](https://www.github.com/cdrfiuba/programador/wiki/usbtinyisp_fab_1_7.tar.gz)
+* [usbtinyisp_pdf_1_7](https://www.github.com/cdrfiuba/programador/wiki/usbtinyisp_pdf_1_7.tar.gz)
