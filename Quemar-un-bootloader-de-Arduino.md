@@ -43,4 +43,4 @@ En el caso de Arduino Nano existen dos bootloaders posibles para distintas versi
 <img src="https://github.com/cdrfiuba/programador/assets/7820753/1e2b4c15-75d0-47ff-83ae-4e3892a4bfd4"/>
 </p>
 
-Finalmente seleccionar "Burn bootloader", debería verse el resultado en la consola del IDE.
+Finalmente seleccionar "Burn Bootloader", debería verse el resultado en la consola del IDE.
