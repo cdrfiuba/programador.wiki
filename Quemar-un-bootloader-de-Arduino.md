@@ -23,7 +23,7 @@ Se conecta entonces el puerto del microcontrolador de tal forma que cada pin enc
 
 Como medida adicional para prevenir errores, asegurarse que la placa no esté conectada ni a un circuito externo, ni por USB a una computadora.
 
-### Utilizando el IDE de Arduino para quemar un bootloader
+## Utilizando el IDE de Arduino para quemar un bootloader
 
 En un principio se podría quemar el bootloader con comandos: Quemar el bootloader es únicamente cargar un archivo [intel HEX](https://en.wikipedia.org/wiki/Intel_HEX) a la placa.
 
