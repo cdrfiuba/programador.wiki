@@ -40,7 +40,7 @@ Seleccionamos USBTinyISP que corresponde al programador del club.
 En el caso de Arduino Nano existen dos bootloaders posibles para distintas versiones de Arduino Nano. Generalmente encontrar cuál de los dos corresponde a nuestra placa es a prueba y error dependiendo la placa que tengamos. Un único bootloader es el que funciona.
 
 <p align="center">
-<img src="https://github.com/cdrfiuba/programador/assets/7820753/de0159c5-778d-43f7-ae34-c3b723f2e6be"/>
+<img src="https://github.com/cdrfiuba/programador/assets/7820753/1e2b4c15-75d0-47ff-83ae-4e3892a4bfd4"/>
 </p>
 
 Finalmente seleccionar "Burn bootloader", debería verse el resultado en la consola del IDE.
