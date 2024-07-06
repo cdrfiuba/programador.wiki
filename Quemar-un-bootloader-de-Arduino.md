@@ -21,6 +21,8 @@ Para asegurarnos que pin del programador es GND, se puede medir la tensión con 
 
 Se conecta entonces el puerto del microcontrolador de tal forma que cada pin encaje en su respectiva ubicación: Basta asegurarnos que GND encaje con GND y el resto sí o sí encajará en su respectivo pin.
 
+Como medida adicional para prevenir errores, asegurarse que la placa no esté conectada ni a un circuito externo, ni por USB a una computadora.
+
 ### Utilizando el IDE de Arduino para quemar un bootloader
 
 En un principio se podría quemar el bootloader con comandos: Quemar el bootloader es únicamente cargar un archivo [intel HEX](https://en.wikipedia.org/wiki/Intel_HEX) a la placa.
@@ -40,3 +42,5 @@ En el caso de Arduino Nano existen dos bootloaders posibles para distintas versi
 <p align="center">
 <img src="https://github.com/cdrfiuba/programador/assets/7820753/de0159c5-778d-43f7-ae34-c3b723f2e6be"/>
 </p>
+
+Finalmente seleccionar "Burn bootloader", debería verse el resultado en la consola del IDE.
